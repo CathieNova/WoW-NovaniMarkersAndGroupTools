@@ -1,0 +1,28 @@
+## Interface: 16001
+## Title: Novani Markers & Group Tools
+## Notes: Raid target markers above your unit frames, and a screen edge shelf with ground markers and group tools.
+## Author: CathieNova
+## Version: 1.0.0
+## Category: Combat
+## OptionalDeps: ElvUI, EllesmereUI, EllesmereUIBlizzardSkin, EllesmereUIUnitFrames
+## SavedVariables: NovaniMarkersGroupToolsDB
+## SavedVariablesPerCharacter: NovaniMarkersGroupToolsCharDB
+## IconTexture: Interface\AddOns\NovaniMarkersGroupTools\Media\logo
+## AddonCompartmentFunc: NovaniMarkersGroupTools_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: NovaniMarkersGroupTools_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: NovaniMarkersGroupTools_OnAddonCompartmentLeave
+## X-Edition: Forever
+
+Core.lua
+
+UI\Style.lua
+UI\Skins.lua
+UI\Animation.lua
+UI\Window.lua
+UI\Controls.lua
+Bar.lua
+Shelf.lua
+GroupPanel.lua
+UI\Pages.lua
+UI\SettingsWindow.lua
+UI\Minimap.lua
